@@ -1,16 +1,16 @@
 # drinking-water-quality-lstm
 
-**LSTM forecasting of drinking-water source quality from USGS NWIS data -- a portfolio prototype for utility-scale ML.**
+**LSTM forecasting of drinking-water source quality from USGS NWIS data: a research prototype for utility-scale forecasting.**
 
 ![Python](https://img.shields.io/badge/python-3.11-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Status](https://img.shields.io/badge/status-portfolio--prototype-orange)
+![Status](https://img.shields.io/badge/status-research--prototype-orange)
 
 ## Why this repository
 
-This is a portfolio prototype, not a research manuscript. It exists to
-demonstrate a specific capability: end-to-end LSTM forecasting of drinking-water
-source quality from public utility data.
+This is a research prototype, not a manuscript. It asks one question: can an
+LSTM beat simple baselines when forecasting source-water quality a week ahead
+from public monitoring data?
 
 The source water is the Cedar River, which supplies the City of Cedar Rapids,
 Iowa (~135,000 people). The data is real and public (USGS NWIS), the code is
@@ -105,7 +105,6 @@ drinking-water-quality-lstm/
 |
 |-- docs/
     |-- methodology.md
-    |-- peleato_alignment.md
 ```
 
 ## Installation
@@ -181,12 +180,12 @@ USGS National Water Information System (NWIS), accessed via the
   reported.
 - **Not deployed.** This is a prototype to demonstrate a pipeline, nothing more.
 
-## Alignment with Prof. Peleato's research
+## Next steps
 
-This prototype maps directly onto the advertised project -- drinking-water
-sources, ML modeling, climate-change impacts, and infrastructure decisions. The
-mapping, and where the prototype would extend in a PhD, is laid out in
-[`docs/peleato_alignment.md`](docs/peleato_alignment.md).
+- Extend from one gage to a regional set of source-water sites.
+- Add weather forecasts and land-use covariates as exogenous inputs.
+- Move from daily to hourly resolution, closer to how treatment decisions are made.
+- Condition the inputs on CMIP6 scenarios to study how source-water risk may shift.
 
 ## Citation
 
@@ -195,7 +194,7 @@ Naimul Islam (2026). drinking-water-quality-lstm.
 https://github.com/Naimul-islam-bd/drinking-water-quality-lstm
 ```
 
-This is a portfolio prototype, not a peer-reviewed publication.
+This is a research prototype, not a peer-reviewed publication.
 
 ## License and contact
 
